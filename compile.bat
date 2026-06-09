@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --name="YOUTUBESAVER" --icon="C:\Users\PCtes\PycharmProjects\YOUTUBESAVER\MUSIC-YOUTUBE-SAVER-2.0\markdown\icon.ico" --add-binary "C:\Users\PCtes\PycharmProjects\YOUTUBESAVER\MUSIC-YOUTUBE-SAVER-2.0\markdown\api-ms-win-core-path-l1-1-0.dll;." main.py
