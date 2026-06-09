@@ -1,0 +1,10 @@
+{
+    "default_download_dir": "C:\\Users\\PCtes/Downloads/YouTubeSaver",
+    "format": "mp3",
+    "quality": "320",
+    "embed_metadata": true,
+    "embed_thumbnail": true,
+    "skip_chapters": false,
+    "proxy": "",
+    "max_concurrent_downloads": 0
+}
